@@ -1,5 +1,5 @@
-@import "colors";
-@import "mixin";
+@use "colors" as *;
+@use "mixin" as *;
 
 html,
 body {

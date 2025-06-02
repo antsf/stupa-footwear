@@ -15,7 +15,7 @@ export default function CanvasAddress() {
   };
 
   useEffect(() => {
-    if (checked) emailInput.current.focus();
+    if (checked && emailInput.current) { (emailInput.current as HTMLInputElement).focus(); }
   }, [checked]);
 
   return (
