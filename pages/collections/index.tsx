@@ -1,6 +1,6 @@
 import React from 'react';
 import Navbar from '../../components/organism/Navbar';
-import Catalog from '../../components/organism/Catalog';
+import Collections from '../../components/organism/Collections';
 import Brand from '../../components/molecules/Brand';
 import Chat from '../../components/molecules/Chat';
 import Feature from '../../components/organism/Feature';
@@ -14,7 +14,7 @@ export default function index() {
             <Navbar />
             <main>
                 <Brand />
-                <Catalog />
+                <Collections />
                 <Chat />
                 <Feature />
                 <Testimonial />
