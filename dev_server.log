@@ -1,0 +1,11 @@
+
+> dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ⚠ Duplicate page detected. pages/collections.tsx and pages/collections/index.tsx resolve to /collections
+ ⚠ Duplicate page detected. pages/collections.tsx and pages/collections/index.tsx resolve to /collections
+ ✓ Ready in 1663ms
