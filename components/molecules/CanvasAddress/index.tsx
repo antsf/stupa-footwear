@@ -8,14 +8,14 @@ import style from './CanvasAddress.module.scss';
 
 export default function CanvasAddress() {
   const [checked, setChecked] = useState(false);
-  const emailInput = useRef();
+  const emailInput = useRef<HTMLInputElement>(null);
 
   const handleCLick = () => {
     setChecked(!checked);
   };
 
   useEffect(() => {
-    if (checked) emailInput.current.focus();
+    if (checked && emailInput.current) emailInput.current.focus();
   }, [checked]);
 
   return (

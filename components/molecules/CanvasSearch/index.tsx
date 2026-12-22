@@ -2,7 +2,10 @@ import style from './CanvasSearch.module.scss';
 
 export default function CanvasSearch() {
   const resetInput = () => {
-    document.getElementById('searchInput').value = '';
+    const input = document.getElementById('searchInput') as HTMLInputElement | null;
+    if (input) {
+      input.value = '';
+    }
   };
   return (
         <div
